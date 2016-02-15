@@ -1,0 +1,1 @@
+A seguir são apresentadas as instruções para instalar o GSAN.
